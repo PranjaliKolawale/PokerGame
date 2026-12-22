@@ -25,7 +25,7 @@ export interface ShuffledGameResponse {
 })
 export class PokerService {
   private http = inject(HttpClient);
-  private apiUrl = 'http://localhost:8080/api/poker/result';
+  private apiUrl = 'https://pokergame-hc7f.onrender.com/';
 
   getNewShuffledGame(): Observable<ShuffledGameResponse> {
     return this.http.get<ShuffledGameResponse>(this.apiUrl);
