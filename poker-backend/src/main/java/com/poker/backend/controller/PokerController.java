@@ -12,7 +12,10 @@ import java.util.*;
 
 @RestController
 @RequestMapping("/api/poker")
-@CrossOrigin(origins = "http://localhost:4200")
+@CrossOrigin(origins = {
+    "http://localhost:4200",
+    "https://poker-game-xi-five.vercel.app/"
+})
 public class PokerController {
 
     private static final Logger logger = LoggerFactory.getLogger(PokerController.class);
