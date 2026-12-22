@@ -14,7 +14,7 @@ import java.util.*;
 @RequestMapping("/api/poker")
 @CrossOrigin(origins = {
     "http://localhost:4200",
-    "https://poker-game-xi-five.vercel.app/"
+    "https://poker-game-xi-five.vercel.app"
 })
 public class PokerController {
 
