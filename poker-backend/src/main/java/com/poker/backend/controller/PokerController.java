@@ -25,6 +25,11 @@ public class PokerController {
         this.pokerService = pokerService;
     }
 
+    @GetMapping("/")
+    public String home() {
+        return "Poker Game Backend is running!";
+    }
+
     @GetMapping("/welcome")
     public String getWelcome() {
         logger.info("Welcome endpoint called");
